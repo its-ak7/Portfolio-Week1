@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajay Krishnan | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="glass">
+    <div class="container">
+      <img src="profile.jpg" alt="Ajay Krishnan" class="profile-pic">
+      <h1>Ajay Krishnan</h1>
+      <p class="subtitle">Computer Science & Design Student</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="glass fade">
+      <h2>About Me</h2>
+      <p>Hello! I’m <strong>Ajay Krishnan</strong>, a Computer Science and Design student from FISAT, Ernakulam. 
+      I enjoy building creative projects using technologies like Python, Django, Unity, and Blender. 
+      I’m passionate about problem-solving and love learning new tools to bring ideas to life.</p>
+    </section>
+
+    <section id="skills" class="glass fade">
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <span>C</span>
+        <span>Java</span>
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React (Basic)</span>
+        <span>SQL</span>
+        <span>Unity 3D</span>
+        <span>Blender</span>
+      </div>
+    </section>
+
+    <section id="projects" class="glass fade">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>Zombie Commando Strike</h3>
+          <p>A VR zombie shooter made using <strong>Unity 3D</strong> and <strong>Blender</strong> — includes AI enemies, levels, and boss fights.</p>
+        </div>
+        <div class="project-card">
+          <h3>Blockchain Organ Donation System</h3>
+          <p>A web app built using <strong>Django</strong> and <strong>Solidity</strong> — uses blockchain for transparent donor data storage.</p>
+        </div>
+        <div class="project-card">
+          <h3>React Web App</h3>
+          <p>A simple, responsive web app created while learning <strong>React</strong>, focusing on clean components and UI.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="glass fade">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="button" onclick="submitForm()">Send Message</button>
+      </form>
+      <p id="msg"></p>
+    </section>
+  </main>
+
+  <footer class="glass">
+    <p>Connect with me:
+      <a href="mailto:v.ajay.krishnan.9@gmail.com">Email</a> |
+      <a href="http://linkedin.com/in/ajay-krishnan-09a69b314" target="_blank">LinkedIn</a>
+    </p>
+    <p>© 2025 Ajay Krishnan</p>
+  </footer>
+
+  <button id="topBtn" onclick="scrollToTop()">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
